@@ -1,6 +1,6 @@
 """Student class diagram mapped to Python.
 
-Author: Farida Batyrova
+Author: Farida Batyrowa
 Student number: 20253832
 """
 

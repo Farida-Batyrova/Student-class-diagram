@@ -1,6 +1,6 @@
 """Example usage of the Student and Course classes.
 
-Author: Farida Batyrova
+Author: Farida Batyrowa
 Student number: 20253832
 """
 
@@ -8,7 +8,7 @@ from student import Student, Course
 
 
 def main():
-    student = Student(20253832, "Farida Batyrova", "farida@example.com", 21)
+    student = Student(20253832, "Farida Batyrowa", "farida@example.com", 21)
     student.gpa = 3.4
 
     oop = Course("SE201", "Object Oriented Programming", 4)
