@@ -27,6 +27,24 @@ Relationship: a student can enroll in many courses, and a course can have many s
 python main.py
 ```
 
+## Graphical interface
+
+`gui.py` is a simple window made with Tkinter. It uses the same `Student` and `Course` classes.
+
+```
+python gui.py
+```
+
+| Part of the window | Class diagram |
+| --- | --- |
+| Form (ID, name, email, age, GPA) | `Student` attributes |
+| Students table | `Student` objects, with `total_credits()` |
+| Enroll and Drop buttons | `enroll()` and `drop()` |
+| Course list | `Course` objects |
+
+Tkinter comes with Python, so nothing extra needs to be installed on Windows.
+Data is kept in memory, so it resets when the window is closed.
+
 ## HTTP API
 
 `api.py` is a simple Flask API that uses the `Student` and `Course` classes.
